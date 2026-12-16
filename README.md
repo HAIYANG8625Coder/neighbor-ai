@@ -86,17 +86,14 @@ The shop's WhatsApp account stays with Meta in the shop's name; we hold only a t
 
 ## Message flow
 
-Every customer message follows the same 9 steps. The webhook only checks and queues; all slow work happens in the worker.
+The webhook only checks and queues; the worker does all the slow work.
 
-1. **Receive.** Meta posts the message to our webhook. The gateway checks the `X-Hub-Signature-256` header against the app secret and rejects anything that fails.
-2. **Queue.** The ingest function saves the message ID, puts the event on a queue and returns HTTP 200. Message IDs already seen are dropped (Meta can resend).
-3. **Lock.** The worker takes one message at a time per chat (a short lock on the customer's number), so replies never cross.
-4. **Check the state.** If the chat is paused for a human, store the message, alert the owner, and stop.
-5. **Rules first.** Fixed rules run before any AI: emergency words (clinic), STOP, "human" or "真人", voice notes. A rule match sends a fixed reply or starts a handoff.
-6. **AI reply.** Claude gets the shop's facts, the last 20 messages of the chat, and a short list of tools (bookings, hold item, handoff). It answers or calls a tool.
-7. **Check the reply.** Prices and times in the reply must match the shop's facts; length under 600 characters; same language as the customer. A failed check becomes a handoff.
-8. **Send.** The worker sends the reply through the Cloud API `/messages` endpoint and stores it.
-9. **Record.** Bookings go to the shop's booking store; the event, cost and timing go to the log for the monthly report.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/message-flow-dark.svg">
+  <img alt="Sequence diagram of one customer message: WhatsApp sends it to the webhook, the worker runs fixed rules, Claude drafts a reply using the shop's Google Sheet, and the worker checks the reply before sending it" src="docs/message-flow.svg">
+</picture>
+
+Every alert to the owner also pauses the bot in that chat (FR-7).
 
 ## AI design
 

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1280" width="1200" height="1280" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, 'PingFang SC', 'Noto Sans CJK SC', sans-serif">
+  <defs><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1f1f"/></marker><marker id="aaccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4600b"/></marker><marker id="agrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8a49c"/></marker></defs>
+  <rect width="1200" height="1280" fill="#ffffff"/>
+  <text x="40" y="46" font-size="21" font-weight="700" fill="#1f1f1f">One customer message, from WhatsApp to the reply</text>
+  <text x="40" y="72" font-size="13.5" font-weight="400" fill="#8a8a8a">Orange: the main path, numbered in order. Grey dashed: answers coming back. Thin solid: fixed replies and handoffs to the owner.</text>
+  <rect x="24" y="556" width="1152" height="112" rx="14" fill="#f0ede6"/>
+  <rect x="24" y="742" width="1152" height="232" rx="14" fill="#f0ede6"/>
+  <line x1="130" y1="176" x2="130" y2="558" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="130" y1="594" x2="130" y2="744" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="130" y1="780" x2="130" y2="1256" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="365" y1="176" x2="365" y2="238" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="365" y1="322" x2="365" y2="558" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="365" y1="594" x2="365" y2="744" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="365" y1="780" x2="365" y2="1256" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="600" y1="176" x2="600" y2="420" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="600" y1="524" x2="600" y2="558" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="600" y1="594" x2="600" y2="744" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="600" y1="780" x2="600" y2="1034" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="600" y1="1118" x2="600" y2="1180" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="600" y1="1246" x2="600" y2="1256" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="835" y1="176" x2="835" y2="558" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="835" y1="594" x2="835" y2="744" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="835" y1="780" x2="835" y2="1256" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="1070" y1="176" x2="1070" y2="558" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="1070" y1="594" x2="1070" y2="744" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <line x1="1070" y1="780" x2="1070" y2="1256" stroke="#a8a49c" stroke-width="2" stroke-dasharray="3 7"/>
+  <text x="44" y="582" font-size="15" font-weight="700" fill="#1f1f1f">IF the chat is paused, or a rule matches: stop here, no AI call</text>
+  <text x="44" y="768" font-size="15" font-weight="700" fill="#1f1f1f">LOOP only when Claude needs a tool, at most 3 times (example: a booking)</text>
+  <rect x="30" y="98" width="200" height="72" rx="9" fill="#1f1f1f" stroke="#1f1f1f" stroke-width="0"/>
+  <text x="130" y="128.925" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">WhatsApp</text>
+  <text x="130" y="157.625" font-size="13.5" font-weight="400" fill="#d9d6cf" text-anchor="middle">customer's chat, via Meta</text>
+  <rect x="265" y="98" width="200" height="72" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="365" y="128.925" font-size="19" font-weight="700" fill="#d4600b" text-anchor="middle">Webhook</text>
+  <text x="365" y="157.625" font-size="13.5" font-weight="400" fill="#6b6b6b" text-anchor="middle">API Gateway + Lambda</text>
+  <rect x="500" y="98" width="200" height="72" rx="10" fill="#ffffff" stroke="#1f1f1f" stroke-width="2.5"/>
+  <text x="600" y="128.925" font-size="19" font-weight="700" fill="#1f1f1f" text-anchor="middle">Worker</text>
+  <text x="600" y="157.625" font-size="13.5" font-weight="400" fill="#6b6b6b" text-anchor="middle">our code</text>
+  <rect x="729" y="92" width="212" height="84" rx="12" fill="#e9c9ae"/>
+  <rect x="735" y="98" width="200" height="72" rx="9" fill="#fcefe5" stroke="#d4600b" stroke-width="2.5"/>
+  <text x="835" y="128.925" font-size="19" font-weight="700" fill="#d4600b" text-anchor="middle">Claude</text>
+  <text x="835" y="157.625" font-size="13.5" font-weight="400" fill="#6b6b6b" text-anchor="middle">claude-opus-5-5</text>
+  <rect x="970" y="98" width="200" height="72" rx="9" fill="#1f1f1f" stroke="#1f1f1f" stroke-width="0"/>
+  <text x="1070" y="128.925" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Shop</text>
+  <text x="1070" y="157.625" font-size="13.5" font-weight="400" fill="#d9d6cf" text-anchor="middle">owner + Google Sheet</text>
+  <path d="M138,220 L357,220" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <text x="247.5" y="209" font-size="14" font-weight="700" fill="#d4600b" text-anchor="middle">1. customer message</text>
+  <rect x="257" y="238" width="216" height="84" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="365" y="265.9" font-size="16" font-weight="700" fill="#d4600b" text-anchor="middle">Check the sender</text>
+  <text x="365" y="290.7" font-size="13" font-weight="400" fill="#6b6b6b" text-anchor="middle">X-Hub-Signature-256,</text>
+  <text x="365" y="307.6" font-size="13" font-weight="400" fill="#6b6b6b" text-anchor="middle">repeated IDs dropped</text>
+  <path d="M357,362 L138,362" fill="none" stroke="#a8a49c" stroke-width="2" stroke-dasharray="10 7" marker-end="url(#agrey)"/>
+  <text x="247.5" y="351" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">HTTP 200 within 1 second</text>
+  <path d="M373,402 L592,402" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <text x="482.5" y="391" font-size="14" font-weight="700" fill="#d4600b" text-anchor="middle">2. queued, one per chat</text>
+  <rect x="485" y="420" width="230" height="104" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="600" y="449.45" font-size="16" font-weight="700" fill="#d4600b" text-anchor="middle">Rules before any AI</text>
+  <text x="600" y="474.25" font-size="13" font-weight="400" fill="#6b6b6b" text-anchor="middle">chat paused? emergency word,</text>
+  <text x="600" y="491.15" font-size="13" font-weight="400" fill="#6b6b6b" text-anchor="middle">STOP, "human" / 真人,</text>
+  <text x="600" y="508.05" font-size="13" font-weight="400" fill="#6b6b6b" text-anchor="middle">voice note</text>
+  <path d="M592,638 L138,638" fill="none" stroke="#1f1f1f" stroke-width="2" marker-end="url(#aink)"/>
+  <text x="247.5" y="627" font-size="14" font-weight="400" fill="#1f1f1f" text-anchor="middle">fixed reply, if a rule matched</text>
+  <path d="M608,638 L1062,638" fill="none" stroke="#1f1f1f" stroke-width="2" marker-end="url(#aink)"/>
+  <text x="952.5" y="627" font-size="14" font-weight="400" fill="#1f1f1f" text-anchor="middle">alert the owner</text>
+  <path d="M608,718 L827,718" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <text x="717.5" y="707" font-size="14" font-weight="700" fill="#d4600b" text-anchor="middle">3. facts + last 20 messages</text>
+  <path d="M827,816 L608,816" fill="none" stroke="#a8a49c" stroke-width="2" stroke-dasharray="10 7" marker-end="url(#agrey)"/>
+  <text x="717.5" y="805" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">tool call: check_slots</text>
+  <path d="M608,858 L1062,858" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <text x="952.5" y="847" font-size="14" font-weight="700" fill="#d4600b" text-anchor="middle">look up or save in the Sheet</text>
+  <path d="M1062,900 L608,900" fill="none" stroke="#a8a49c" stroke-width="2" stroke-dasharray="10 7" marker-end="url(#agrey)"/>
+  <text x="952.5" y="889" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">free slots</text>
+  <path d="M608,942 L827,942" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <text x="717.5" y="931" font-size="14" font-weight="700" fill="#d4600b" text-anchor="middle">tool result</text>
+  <path d="M827,1016 L608,1016" fill="none" stroke="#a8a49c" stroke-width="2" stroke-dasharray="10 7" marker-end="url(#agrey)"/>
+  <text x="717.5" y="1005" font-size="14" font-weight="400" fill="#6b6b6b" text-anchor="middle">draft reply</text>
+  <rect x="472" y="1034" width="256" height="84" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="600" y="1061.9" font-size="16" font-weight="700" fill="#d4600b" text-anchor="middle">Check the reply</text>
+  <text x="600" y="1086.7" font-size="13" font-weight="400" fill="#6b6b6b" text-anchor="middle">prices and times match the facts,</text>
+  <text x="600" y="1103.6" font-size="13" font-weight="400" fill="#6b6b6b" text-anchor="middle">under 600 characters, same language</text>
+  <path d="M732,1076 L1062,1076" fill="none" stroke="#1f1f1f" stroke-width="2" marker-end="url(#aink)"/>
+  <text x="952.5" y="1065" font-size="14" font-weight="400" fill="#1f1f1f" text-anchor="middle">if it fails: alert the owner</text>
+  <path d="M592,1162 L138,1162" fill="none" stroke="#d4600b" stroke-width="2.5" marker-end="url(#aaccent)"/>
+  <text x="247.5" y="1151" font-size="14" font-weight="700" fill="#d4600b" text-anchor="middle">4. send the reply</text>
+  <rect x="492" y="1180" width="216" height="66" rx="9" fill="#ffffff" stroke="#d8d4cc" stroke-width="1.5"/>
+  <text x="600" y="1207.35" font-size="16" font-weight="700" fill="#d4600b" text-anchor="middle">Save to the log</text>
+  <text x="600" y="1232.15" font-size="13" font-weight="400" fill="#6b6b6b" text-anchor="middle">chat, cost and timing</text>
+</svg>
